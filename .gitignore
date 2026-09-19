@@ -1,0 +1,15 @@
+# Entorno
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Artefactos pesados (cuando existan)
+models/*.pt
+models/*.pkl
+
+# Sistema / editor
+.DS_Store
+.vscode/

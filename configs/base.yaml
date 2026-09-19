@@ -1,0 +1,3 @@
+seed
+test_size: 0.2 
+n_folds: 5

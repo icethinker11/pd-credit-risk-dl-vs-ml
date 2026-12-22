@@ -63,11 +63,17 @@ pd-credit-risk-dl-vs-ml/
 │   └── processed/    # Datos limpios y con features
 ├── docs/             # Decisiones, planteamiento, model card
 ├── notebooks/
-│   ├── 01_eda.ipynb
-│   ├── 02_preprocessing.ipynb
-│   ├── 03_modelos_ml.ipynb
-│   ├── 04_modelos_dl.ipynb          # Extra
-│   └── 05_comparacion_shap.ipynb
+│   ├── 00_setup.ipynb              # E0 · Entorno y diagnóstico
+│   ├── 01_negocio.ipynb            # E1 · Problema de negocio
+│   ├── 02a_diccionario.ipynb       # E2 · Diccionario de datos
+│   ├── 02b_auditoria.ipynb         # E2 · Calidad de datos
+│   ├── 03_eda.ipynb                # E3 · Análisis exploratorio
+│   ├── 04_features.ipynb           # E4 · Feature engineering
+│   ├── 05_modelado.ipynb           # E5 · Modelos de ML
+│   ├── 06_evaluacion.ipynb         # E6 · Métricas y calibración
+│   ├── 07_explicabilidad.ipynb     # E7 · SHAP y equidad
+│   ├── 08_politica.ipynb           # E8 · Scorecard y política
+│   └── 09_extra_dl.ipynb           # Extra · Deep learning
 ├── src/              # Código reutilizable (preprocessing, train, evaluate)
 ├── requirements.txt
 └── README.md
